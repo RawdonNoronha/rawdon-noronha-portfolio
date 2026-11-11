@@ -33,6 +33,7 @@ export const metadata: Metadata = {
     "Rawdon portfolio",
     "Rawdons portfolio",
     "Software Developer",
+    "Rawdon",
     "React Developer",
     "Next.js Developer",
   ],

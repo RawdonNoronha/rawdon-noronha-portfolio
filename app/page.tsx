@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/card"
 import EmailDialog from "./components/EmailDialog/EmailDialog";
 import { Separator } from "@/components/ui/separator";
+import Link from "next/link";
 
 export default function Home() {
   const [open, setOpen] = useState(false);
@@ -66,11 +67,16 @@ export default function Home() {
             <div className="flex flex-col gap-7 lg:w-1/3">
               <div className="flex flex-col gap-2">
                 <p className="font-mono text-sm text-gray-400">RECENTLY</p>
-                <p className="font-mono">
-                  Full Stack Web Developer{" "}
-                  <span className="inline-flex items-center gap-1 underline underline-offset-4 cursor-pointer">
-                    @13thJune Infotech <CustomLink />
-                  </span>
+                <p className="font-mono flex flex-col">
+                  Window Installer{" "}
+                  <Link
+                    href="https://www.dalganwindows.ie"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 whitespace-nowrap underline underline-offset-4 cursor-pointer"
+                  >
+                    @Dalgan Windows Ltd. <CustomLink />
+                  </Link>
                 </p>
               </div>
 
@@ -104,7 +110,7 @@ export default function Home() {
         <section>
           <div className="flex flex-col gap-4">
             <h1 className='text-4xl'>
-              About Me
+              About
             </h1>
             <p className="text-lg text-gray-300">
               I&apos;m a Computer Engineering graduate and software developer who enjoys turning ideas into engaging, practical digital experiences. My work spans frontend development, backend systems, and machine learning, with hands-on experience building applications using React, Next.js, ASP.NET, JavaScript, SQL, and Python.
@@ -206,7 +212,7 @@ export default function Home() {
                     <div className="absolute top-0 bottom-0 w-px bg-gray-700" />
 
                     {/* Dot */}
-                    <div className="relative z-10 mt-1 h-3 w-3 shrink-0 rounded-full border-2 border-gray-900 bg-vivid-orange" />
+                    <div className="relative z-8 mt-1 h-3 w-3 shrink-0 rounded-full border-2 border-gray-900 bg-vivid-orange" />
                   </div>
 
                   {/* Experience content */}
