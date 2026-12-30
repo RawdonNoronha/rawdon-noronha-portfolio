@@ -68,7 +68,7 @@ export default function Home() {
               <div className="flex flex-col gap-2">
                 <p className="font-mono text-sm text-gray-400">RECENTLY</p>
                 <p className="font-mono flex flex-col">
-                  Window Installer{" "}
+                  Administrative assistant{" "}
                   <Link
                     href="https://www.dalganwindows.ie"
                     target="_blank"
